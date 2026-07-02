@@ -62,7 +62,7 @@ function creatCards(arr) {
     result += `
     <div class="col-md-3 mt-4" id="${ele.id}">
     <div class="card">
-      <div class="card-header" data-placement="top" title="${ele.name}">${ele.title}</div>
+      <div class="card-header" data-toggle="tooltip" data-placement="top" title="${ele.title}">${ele.title}</div>
       <div class="card-body">
         <p>${ele.userId}</p>
         <h6>${ele.completed}</h6>
@@ -122,7 +122,7 @@ function creatSingleCard(newObj) {
   div.innerHTML = `
   
   <div class="card">
-  <div class="card-header" data-placement="top" title="${newObj.name}">${newObj.title}</div>
+  <div class="card-header" data-toggle="tooltip" data-placement="top" title="${newObj.title}">${newObj.title}</div>
   <div class="card-body">
     <p>${newObj.userId}</p>
     <h6>${newObj.completed}</h6>
@@ -227,7 +227,7 @@ function updateOnUI(updateObj) {
   div.id = updateObj.id;
   div.innerHTML = `
         <div class="card">
-        <div class="card-header" data-placement="top" title="${updateObj.name}">${updateObj.title}</div>
+        <div class="card-header" data-toggle="tooltip" data-placement="top" title="${updateObj.title}">${updateObj.title}</div>
         <div class="card-body">
           <p>${updateObj.userId}</p>
           <h6>${updateObj.completed}</h6>
